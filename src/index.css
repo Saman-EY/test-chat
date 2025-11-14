@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: yekan;
+  font-style: normal;
+  font-weight: 400;
+  src: url("/public/fonts/Yekan_Bakh_Fanum_Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: yekan;
+  font-style: normal;
+  font-weight: 500;
+  src: url("/public/fonts/Yekan_Bakh_Fanum_Medium.woff2") format("woff2");
+}
+@font-face {
+  font-family: yekan;
+  font-style: normal;
+  font-weight: 600;
+  src: url("/public/fonts/Yekan_Bakh_Fanum_Semi_Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: yekan;
+  font-style: normal;
+  font-weight: 700;
+  src: url("/public/fonts/Yekan_Bakh_Fanum_Bold.woff2") format("woff2");
+}
+
+@theme {
+  --bgColor: #f4f4f8;
+  --primaryBlue: #10a5e7;
+}
+
+:root {
+  font-family: yekan, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 500;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* font-feature-settings: "ss02"; */
+}
+
+body {
+  margin: 0;
+  background-color: var(--bgColor);
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  cursor: pointer;
+}
+
+input, textarea {
+  outline: none;
+}
